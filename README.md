@@ -4,6 +4,7 @@ This repository contains the complete draft of **Computer Science Fundamentals f
 
 Start here:
 
+- [Download the PDF edition](cs-fundamentals-interview-textbook/Computer-Science-Fundamentals-Interview-Textbook.pdf) — 308 pages, bookmarked, with a linked table of contents
 - [Textbook home page](cs-fundamentals-interview-textbook/README.md)
 - [Table of contents](cs-fundamentals-interview-textbook/TABLE-OF-CONTENTS.md)
 - [Reader's guide](cs-fundamentals-interview-textbook/HOW-TO-USE.md)
