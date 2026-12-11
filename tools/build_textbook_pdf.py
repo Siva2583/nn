@@ -61,6 +61,19 @@ MONO_BOLD = "Mono-Bold"
 
 LINK_MAP: dict[str, str] = {}
 
+BOOK_TITLE = "Computer Science Fundamentals for Software Engineering Interviews"
+COVER_TAGLINE = "A mechanism-first textbook for SDE, backend, Java, and full-stack interviews"
+COVER_EDITION = "Draft edition · December 2026 · Markdown source in the accompanying repository"
+COVER_LINES = ["Computer Science", "Fundamentals for", "Software Engineering", "Interviews"]
+COVER_SUBJECTS = "Operating Systems  ·  Database Management Systems  ·  Computer Networks"
+COVER_CONTENTS_TITLE = "WHAT THIS BOOK CONTAINS"
+COVER_ITEMS = [
+    "Part I — Operating Systems: processes, scheduling, synchronization, memory, I/O, and the JVM",
+    "Part II — Databases: SQL, normalization, indexing, transactions, isolation, and backend integration",
+    "Part III — Computer Networks: layering, TCP and UDP, HTTP and TLS, DNS, and service architecture",
+    "Part IV — Interview Mastery: 100 core questions, 50 tricky follow-ups, mock interviews",
+]
+
 
 # --------------------------------------------------------------------------- #
 # Fonts
@@ -458,30 +471,23 @@ class TextbookDoc(BaseDocTemplate):
         canv.drawString(MARGIN_X + 6, PAGE_H - 92, "COMPUTER SCIENCE  ·  INTERVIEW PREPARATION")
         canv.setFont(DEJAVU_BOLD, 33)
         y = PAGE_H - 150
-        for line in ["Computer Science", "Fundamentals for", "Software Engineering", "Interviews"]:
+        for line in COVER_LINES:
             canv.drawString(MARGIN_X + 6, y, line)
             y -= 38
         canv.setFont(DEJAVU, 12.5)
         canv.setFillColor(colors.HexColor("#CFE0F0"))
-        canv.drawString(MARGIN_X + 6, PAGE_H - 300,
-                        "Operating Systems  ·  Database Management Systems  ·  Computer Networks")
+        canv.drawString(MARGIN_X + 6, PAGE_H - 300, COVER_SUBJECTS)
         canv.setFillColor(colors.HexColor("#E8EEF5"))
         canv.setFont(DEJAVU, 10.5)
-        canv.drawString(MARGIN_X + 6, PAGE_H - 326,
-                        "A mechanism-first textbook for SDE, backend, Java, and full-stack interviews")
+        canv.drawString(MARGIN_X + 6, PAGE_H - 326, COVER_TAGLINE)
         canv.setFillColor(colors.HexColor("#1A4269"))
         canv.rect(0, 0, PAGE_W, PAGE_H * 0.56 - 4, stroke=0, fill=1)
         canv.setFillColor(colors.white)
         canv.setFont(DEJAVU_BOLD, 11)
-        canv.drawString(MARGIN_X + 6, PAGE_H * 0.56 - 96, "WHAT THIS BOOK CONTAINS")
+        canv.drawString(MARGIN_X + 6, PAGE_H * 0.56 - 96, COVER_CONTENTS_TITLE)
         canv.setFont(DEJAVU, 10)
         canv.setFillColor(colors.HexColor("#D5E3F0"))
-        items = [
-            "Part I — Operating Systems: processes, scheduling, synchronization, memory, I/O, and the JVM",
-            "Part II — Databases: SQL, normalization, indexing, transactions, isolation, and backend integration",
-            "Part III — Computer Networks: layering, TCP and UDP, HTTP and TLS, DNS, and service architecture",
-            "Part IV — Interview Mastery: 100 core questions, 50 tricky follow-ups, mock interviews",
-        ]
+        items = COVER_ITEMS
         y = PAGE_H * 0.56 - 136
         for item in items:
             canv.setFont(DEJAVU, 9.6)
@@ -491,8 +497,7 @@ class TextbookDoc(BaseDocTemplate):
             y -= 12.5 * (len(wrap_text(item, 392, DEJAVU, 9.6)) + 1)
         canv.setFont(DEJAVU, 9)
         canv.setFillColor(colors.HexColor("#B9CDE0"))
-        canv.drawString(MARGIN_X + 6, 52,
-                        "Draft edition · December 2026 · Markdown source in the accompanying repository")
+        canv.drawString(MARGIN_X + 6, 52, COVER_EDITION)
         canv.restoreState()
 
     def body_page(self, canv, doc):
@@ -503,8 +508,7 @@ class TextbookDoc(BaseDocTemplate):
             canv.line(MARGIN_X, 42, PAGE_W - MARGIN_X, 42)
             canv.setFont(DEJAVU, 7.3)
             canv.setFillColor(GRAY)
-            canv.drawString(MARGIN_X, 30,
-                            "Computer Science Fundamentals for Software Engineering Interviews")
+            canv.drawString(MARGIN_X, 30, BOOK_TITLE)
             total = getattr(doc, "total_pages", None)
             label = "Page %d" % doc.page
             if total:

@@ -16,3 +16,5 @@ derived font is cached in a temporary directory.
 
 Requirements: `reportlab`, `fonttools`, and DejaVu fonts (standard on most
 Linux distributions). No browser or LaTeX toolchain is needed.
+
+`build_study_plan_pdf.py` renders `condensed-textbook/STUDY-PLAN.md` as a standalone printable PDF using the same styles and page template.

@@ -2,7 +2,7 @@
 
 A compact companion to the full textbook in this repository. Same subjects, same mechanism-first approach, same interview focus — written for revision and for readers who want the essentials without the long-form exposition.
 
-A single PDF edition (77 pages, bookmarked, linked contents) is available at [Computer-Science-Fundamentals-Condensed.pdf](Computer-Science-Fundamentals-Condensed.pdf).
+A single PDF edition (77 pages, bookmarked, linked contents) is available at [Computer-Science-Fundamentals-Condensed.pdf](Computer-Science-Fundamentals-Condensed.pdf). A seven-day study schedule is also available as [STUDY-PLAN.md](STUDY-PLAN.md) and [Seven-Day-Interview-Plan.pdf](Seven-Day-Interview-Plan.pdf).
 
 ## Who this is for
 
