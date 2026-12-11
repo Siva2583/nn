@@ -4,7 +4,7 @@
 
 **A mechanism-first textbook for SDE, backend, Java, and full-stack interviews**
 
-A single PDF edition of the complete book — all four parts, with a linked table of contents, PDF bookmarks, and page numbers — is available at [Computer-Science-Fundamentals-Interview-Textbook.pdf](Computer-Science-Fundamentals-Interview-Textbook.pdf). The Markdown chapters remain the source of truth; the PDF is generated from them.
+A single PDF edition of the complete book — all four parts, with a linked table of contents, PDF bookmarks, and page numbers — is available at [Computer-Science-Fundamentals-Interview-Textbook.pdf](Computer-Science-Fundamentals-Interview-Textbook.pdf). The Markdown chapters remain the source of truth; the PDF is generated from them. A shorter companion edition lives at [condensed-textbook/](../../condensed-textbook/README.md).
 
 ---
 
